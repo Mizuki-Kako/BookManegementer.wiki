@@ -1,0 +1,11 @@
+Welcome to the BookManegementer wiki!
+# このプログラムの目的
+研究室の本を管理したい。  
+プログラミングの実践をしたい。  
+# 開発環境
+Python3  
+ライブラリのSQlite3  
+## SQlite3の構文
+`import sqlite3`普通にインポート  
+`conn = sqlite3.connect('example.db')`データベースの作成  
+`cur = conn.cursor()`よくわからんがカーソルをという変数に置き換える。簡略化のためと思われる。
