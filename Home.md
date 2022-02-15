@@ -13,3 +13,7 @@ Python3
 `conn.commit()`  
 `conn.close()`commitで変更を保存、closeでデータベースを閉じる。  
 `cur.execute("INSERT INTO stocks VALUES (?,?,?)",(1,2345,"スタンフォード式"))`行の追加、クエリの全文を入力するのは危険らしく、?を使って具体的な変数のみを扱う。
+
+## 本の情報の入手
+こちらのサイトのコードを写した。https://expy-style.net/python/isbn-ndl-api/  
+国立図書館のAPIを使うことで本の情報を入手できる。
