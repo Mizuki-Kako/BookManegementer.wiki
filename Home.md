@@ -11,4 +11,5 @@ Python3
 `cur = conn.cursor()`よくわからんがカーソルをという変数に置き換える。簡略化のためと思われる。  
 `cur.execute('''CREATE TABLE stocks(id real, book_id real, name text)''')`テーブルの列を指定、stocksが今回のテーブルの名前、その後の括弧の中は列の名前、その型となっている。  
 `conn.commit()`  
-`conn.close()`commitで変更を保存、closeでデータベースを閉じる。
+`conn.close()`commitで変更を保存、closeでデータベースを閉じる。  
+`cur.execute("INSERT INTO stocks VALUES (?,?,?)",(1,2345,"スタンフォード式"))`行の追加、クエリの全文を入力するのは危険らしく、?を使って具体的な変数のみを扱う。
