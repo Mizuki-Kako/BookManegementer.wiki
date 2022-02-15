@@ -8,4 +8,7 @@ Python3
 ## SQlite3の構文
 `import sqlite3`普通にインポート  
 `conn = sqlite3.connect('example.db')`データベースの作成  
-`cur = conn.cursor()`よくわからんがカーソルをという変数に置き換える。簡略化のためと思われる。
+`cur = conn.cursor()`よくわからんがカーソルをという変数に置き換える。簡略化のためと思われる。  
+`cur.execute('''CREATE TABLE stocks(id real, book_id real, name text)''')`テーブルの列を指定、stocksが今回のテーブルの名前、その後の括弧の中は列の名前、その型となっている。  
+`conn.commit()`  
+`conn.close()`commitで変更を保存、closeでデータベースを閉じる。
