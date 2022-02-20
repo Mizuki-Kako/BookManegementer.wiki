@@ -14,6 +14,8 @@ Pythonプログラムでの操作
 `conn.commit()`  
 `conn.close()`commitで変更を保存、closeでデータベースを閉じる。  
 `cur.execute("INSERT INTO stocks VALUES (?,?,?)",(1,2345,"スタンフォード式"))`行の追加、クエリの全文を入力するのは危険らしく、?を使って具体的な変数のみを扱う。  
+`cur.execute("SELECT * FROM stocks WHERE isbn = ?", (input_value,))`stocksというテーブルの中からisbn列の指定のものを取り出す。  
+`cur.fetchone()`該当する行1つの取り出し。もう一度使うと2つ目に移行。
 コマンドラインでは  
 `sqlite データベース名.db`で操作モードに変わる。  
 `.quit`で操作画面を終了、コマンドラインに戻る。  
